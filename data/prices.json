@@ -1,7 +1,7 @@
 {
   "proxy_budget": {
     "cycle": "2026-12",
-    "used": 192
+    "used": 204
   },
   "proxy_credits_this_run": 12,
   "series": {
@@ -255,6 +255,10 @@
       {
         "price": 124.98,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 124.98,
+        "ts": "2026-12-27"
       }
     ],
     "cuckoo-official-cr0685fw": [
@@ -469,6 +473,10 @@
       {
         "price": 249.99,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 249.99,
+        "ts": "2026-12-27"
       }
     ],
     "dyson-hp2-denox-nickelgold": [
@@ -663,6 +671,10 @@
       {
         "price": 894.0,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 894.0,
+        "ts": "2026-12-27"
       }
     ],
     "dyson-hushjet-compact-blackteal": [
@@ -857,6 +869,10 @@
       {
         "price": 499.0,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 499.0,
+        "ts": "2026-12-27"
       }
     ],
     "goodguys-dyson-v15": [
@@ -1099,6 +1115,10 @@
       {
         "price": 745.0,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 745.0,
+        "ts": "2026-12-27"
       }
     ],
     "goodguys-panasonic-nn-st665b": [
@@ -1313,6 +1333,10 @@
       {
         "price": 289.0,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 289.0,
+        "ts": "2026-12-27"
       }
     ],
     "harveynorman-nest-wifi-pro-1pk": [
@@ -1407,6 +1431,10 @@
       {
         "price": 148.0,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 148.0,
+        "ts": "2026-12-27"
       }
     ],
     "jbhifi-sony-xm5": [
@@ -1653,6 +1681,10 @@
       {
         "price": 369.0,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 369.0,
+        "ts": "2026-12-27"
       }
     ],
     "kitchenwarehouse-wolstead-saucepan-20cm": [
@@ -1747,6 +1779,10 @@
       {
         "price": 119.95,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 119.95,
+        "ts": "2026-12-27"
       }
     ],
     "mydeal-wolstead-superior-saucepan-20cm": [
@@ -1967,6 +2003,10 @@
       {
         "price": 147.0,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 147.0,
+        "ts": "2026-12-27"
       }
     ],
     "petmeds-proplan-toy-5lb": [
@@ -2213,84 +2253,88 @@
       {
         "price": 20.68,
         "ts": "2026-12-26"
+      },
+      {
+        "price": 20.68,
+        "ts": "2026-12-27"
       }
     ]
   },
   "status": {
     "costco-cuckoo-cr0685fw": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "json-ld",
       "ok": true,
       "proxy": false
     },
     "cuckoo-official-cr0685fw": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "json-ld",
       "ok": true,
       "proxy": false
     },
     "dyson-hp2-denox-nickelgold": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "json-ld",
       "ok": true,
       "proxy": false
     },
     "dyson-hushjet-compact-blackteal": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "json-ld",
       "ok": true,
       "proxy": false
     },
     "goodguys-dyson-v15": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "json-ld",
       "ok": true,
       "proxy": false
     },
     "goodguys-panasonic-nn-st665b": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "json-ld",
       "ok": true,
       "proxy": false
     },
     "harveynorman-nest-wifi-pro-1pk": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "credits": 10,
       "method": "json-ld",
       "ok": true,
       "proxy": true
     },
     "jbhifi-sony-xm5": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "json-ld",
       "ok": true,
       "proxy": false
     },
     "kitchenwarehouse-wolstead-saucepan-20cm": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "credits": 1,
       "method": "json-ld",
       "ok": true,
       "proxy": true
     },
     "mydeal-wolstead-superior-saucepan-20cm": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "error": "HTTP 410（经代理访问时目标网站返回的状态码）",
       "ok": false,
       "proxy": true
     },
     "officeworks-nest-wifi-pro-1pk": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "selector",
       "ok": true,
       "proxy": false
     },
     "petmeds-proplan-toy-5lb": {
-      "at": "2026-12-26T01:43:36+00:00",
+      "at": "2026-12-27T01:00:19+00:00",
       "method": "selector",
       "ok": true,
       "proxy": false
     }
   },
-  "updated": "2026-12-26T01:43:36+00:00"
+  "updated": "2026-12-27T01:00:19+00:00"
 }
